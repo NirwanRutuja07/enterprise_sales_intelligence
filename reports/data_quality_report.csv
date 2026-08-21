@@ -1,0 +1,6 @@
+dataset,rows,null_values,duplicate_rows,errors,status
+customers,1000,0,0,[],PASSED
+products,240,0,0,[],PASSED
+suppliers,50,0,0,[],PASSED
+orders,10000,0,0,[],PASSED
+order_items,25066,0,3,[],PASSED
